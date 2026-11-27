@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Dharshini ❤️</title>
+<style>
+:root{--pink:#ff6f9f;--rose:#e83e75;--soft:#fff0f5;--ink:#5a2940}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:linear-gradient(135deg,#fff7fa,#ffe3ed,#fff8fb);overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}
+section{padding:70px 18px;max-width:900px;margin:auto;text-align:center}
+h1,h2{margin:0 0 18px}
+h1{font-size:clamp(2.4rem,8vw,5rem);color:#c72f68}
+h2{font-size:clamp(1.8rem,5vw,3rem);color:#c72f68}
+p{line-height:1.8;font-size:1.08rem}
+.small{font-size:.92rem;opacity:.8}
+.card{background:#ffffffd9;border:1px solid #ffd0df;border-radius:24px;padding:26px;box-shadow:0 12px 35px #d95b8620;margin:18px auto}
+.btn{background:var(--rose);color:white;padding:13px 22px;border-radius:999px;margin:8px;box-shadow:0 7px 18px #e83e7530;transition:.2s}
+.btn:hover{transform:translateY(-2px);background:#c72f68}
+.btn.alt{background:white;color:var(--rose);border:1px solid #ffc0d5}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;padding:28px 16px}
+.hero-inner{max-width:750px;text-align:center;z-index:2}
+.heart{color:#f24b83;font-size:1.5rem;animation:beat 1.4s infinite}
+@keyframes beat{50%{transform:scale(1.22)}}
+.envelope{font-size:100px;display:block;margin:12px auto;cursor:pointer;filter:drop-shadow(0 8px 10px #d95b8630);transition:.3s}
+.envelope:hover{transform:rotate(-5deg) scale(1.06)}
+#letter{display:none;text-align:left;white-space:pre-line}
+.count-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0}
+.count-box{background:#fff0f5;border-radius:16px;padding:18px 6px;border:1px solid #ffd0df}
+.count-box strong{display:block;font-size:clamp(1.5rem,5vw,2.6rem);color:#c72f68}
+.count-box span{font-size:.85rem}
+.message-box{min-height:130px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;line-height:1.7}
+.heart-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.reason{background:#fff0f5;border:1px solid #ffd0df;border-radius:18px;padding:15px 8px;color:#c72f68;font-size:1.8rem}
+.reason span{display:block;font-size:.82rem;margin-top:8px;color:var(--ink)}
+
+
+
+
+.flower{font-size:clamp(3rem,10vw,6rem);animation:bloom 3s ease-in-out infinite alternate}
+@keyframes bloom{from{transform:scale(.75) rotate(-8deg)}to{transform:scale(1.08) rotate(8deg)}}
+.final{display:none}
+.floating{position:fixed;bottom:-40px;z-index:0;pointer-events:none;animation:floatUp linear forwards;opacity:.55}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+footer{text-align:center;padding:25px;color:#b65c7e}
+section{padding:52px 15px.card{padding:20px}.heart-grid{grid-template-columns:repeat(2,1fr)}.count-box{padding:14px 3px}.count-box span{font-size:.75rem}}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+ <div class="hero-inner">
+  <div class="heart">♡ ♡ ♡</div>
+  <p class="small">A little website made with love</p>
+  <h1>For My Dharshini</h1>
+  <p>Some words from my heart, just for you.</p>
+  <div class="envelope" role="button" tabindex="0" onclick="openLetter()" onkeydown="if(event.key==='Enter')openLetter()">💌</div>
+  <button class="btn" onclick="openLetter()">Open My Heart</button>
+  <p class="small">Tap the envelope to open your letter</p>
+  <div class="card" id="letter">
+   <h2 style="font-size:1.7rem">My Dear Dharshini, ❤️</h2>
+   <p>There is something I want to tell you from my heart...</p>
+   <p>Sometimes, things get misunderstood even when we never meant to hurt each other. I don't want confusion to create distance between us. Your feelings matter to me, and I want us to understand each other with patience and love.</p>
+   <p>Our story began on February 14, 2023, and you have been such a special part of my life ever since. I cherish our memories, our smiles, and every little moment we have shared.</p>
+   <p>I'm sorry this misunderstanding hurt you. I hope we can talk peacefully, listen to each other, and get through this together. I don't want us to be against each other—I want us to be a team.</p>
+   <p>Take your time, my love. I'm here whenever you're ready. ❤️</p>
+  </div>
+ </div>
+</header>
+
+<section id="countdown">
+ <h2>Our Love Story</h2>
+ <div class="card">
+  <p>Our journey began on</p>
+  <h2 style="font-size:2rem">February 14, 2023</h2>
+  <p>We've been together for</p>
+  <div class="count-grid">
+   <div class="count-box"><strong id="days">0</strong><span>Days</span></div>
+   <div class="count-box"><strong id="hours">0</strong><span>Hours</span></div>
+   <div class="count-box"><strong id="minutes">0</strong><span>Minutes</span></div>
+   <div class="count-box"><strong id="seconds">0</strong><span>Seconds</span></div>
+  </div>
+  <p class="small">And every day is another page in our story. ♡</p>
+ </div>
+ <div class="card">
+  <h2 style="font-size:1.8rem">Next Anniversary</h2>
+  <p>Counting down to February 14, 2027</p>
+  <div class="count-grid">
+   <div class="count-box"><strong id="ad">0</strong><span>Days</span></div>
+   <div class="count-box"><strong id="ah">0</strong><span>Hours</span></div>
+   <div class="count-box"><strong id="am">0</strong><span>Minutes</span></div>
+   <div class="count-box"><strong id="as">0</strong><span>Seconds</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="messages">
+ <h2>Little Messages For You 💌</h2>
+ <div class="card">
+  <div class="message-box" id="message">You are my favourite part of every day. ❤️</div>
+  <button class="btn" onclick="nextMessage()">Read Another Message</button>
+ </div>
+</section>
+
+<section id="reasons">
+ <h2>10 Reasons I Love You</h2>
+ <p class="small">Tap each heart to reveal a little reason.</p>
+ <div class="heart-grid" id="heartGrid"></div>
+</section>
+
+<section id="forgive">
+ <h2>One Little Question...</h2>
+ <div class="card">
+  <div class="flower">🌷💗🌷</div>
+  <p>Dharshini, can we leave this misunderstanding behind and talk when you're ready?</p>
+  <button class="btn" onclick="showFinal()">Yes, let's talk ❤️</button>
+  <button class="btn alt" onclick="showTime()">I need some time 🤍</button>
+  <p id="response" class="small"></p>
+ </div>
+</section>
+
+<section class="final" id="final">
+ <div class="card">
+  <div class="flower">🌸💖🌸</div>
+  <h1 style="font-size:clamp(2rem,7vw,4rem)">Our Story Continues</h1>
+  <p>Thank you for being a beautiful part of my life, Dharshini.</p>
+  <p><b>February 14, 2023 — Always us. ❤️</b></p>
+ </div>
+</section>
+
+<footer>Made with love, just for Dharshini ♡</footer>
+
+<script>
+const startDate = new Date(2023, 1, 14, 0, 0, 0); // Feb = 1
+const messages = [
+ "February 14, 2023 was the beginning of my favourite love story. ❤️",
+ "Even on difficult days, I still cherish the love that brought us together.",
+ "You are not just a part of my life—you are one of my favourite parts.",
+ "I want us to understand each other, not misunderstand each other.",
+ "If I could go back to that first day, I'd still be happy to choose you.",
+ "Your smile has a special place in my heart.",
+ "I may not always find the perfect words, but my care for you is real.",
+ "Let's face misunderstandings together, hand in hand.",
+ "Thank you for every memory, every laugh, and every little moment.",
+ "My favourite chapter is the one we're still writing together. ❤️"
+];
+let messageIndex = 0;
+function openLetter(){
+ const letter=document.getElementById('letter');
+ letter.style.display='block';
+ letter.scrollIntoView({behavior:'smooth',block:'center'});
+}
+function updateCountdown(){
+ const now=new Date();
+ let diff=Math.max(0,now-startDate);
+ const d=Math.floor(diff/86400000),h=Math.floor(diff/3600000)%24,m=Math.floor(diff/60000)%60,s=Math.floor(diff/1000)%60;
+ document.getElementById('days').textContent=d;
+ document.getElementById('hours').textContent=h;
+ document.getElementById('minutes').textContent=m;
+ document.getElementById('seconds').textContent=s;
+ let next=new Date(now.getFullYear(),1,14,0,0,0);
+ if(now>=next) next=new Date(now.getFullYear()+1,1,14,0,0,0);
+ let left=next-now;
+ document.getElementById('ad').textContent=Math.floor(left/86400000);
+ document.getElementById('ah').textContent=Math.floor(left/3600000)%24;
+ document.getElementById('am').textContent=Math.floor(left/60000)%60;
+ document.getElementById('as').textContent=Math.floor(left/1000)%60;
+}
+function nextMessage(){
+ messageIndex=(messageIndex+1)%messages.length;
+ document.getElementById('message').textContent=messages[messageIndex];
+}
+const reasons=[
+ "Your beautiful smile","Your kind heart","The way you care",
+ "Your little laugh","The memories we share","Your lovely personality",
+ "You make ordinary days special","Your strength","The comfort you bring",
+ "Simply because you're you ❤️"
+];
+const heartGrid=document.getElementById('heartGrid');
+reasons.forEach((reason,i)=>{
+ const b=document.createElement('button');b.className='reason';b.innerHTML='♡<span>Reason '+(i+1)+'</span>';
+ b.onclick=()=>{b.innerHTML='❤️<span>'+reason+'</span>';b.disabled=true};
+ heartGrid.appendChild(b);
+});
+
+
+
+function showFinal(){
+ document.getElementById('response').textContent="I'm glad. Let's talk gently and understand each other. ❤️";
+ document.getElementById('final').style.display='block';
+ document.getElementById('final').scrollIntoView({behavior:'smooth'});
+ burstHearts();
+}
+function showTime(){
+ document.getElementById('response').textContent="Take all the time you need. I'll respect your feelings and be here when you're ready. 🤍";
+}
+function burstHearts(){
+ for(let i=0;i<18;i++){
+  const e=document.createElement('div');e.className='floating';e.textContent=['♡','💗','🌸','❤️'][Math.floor(Math.random()*4)];
+  e.style.left=Math.random()*100+'vw';e.style.animationDuration=(4+Math.random()*4)+'s';e.style.fontSize=(18+Math.random()*25)+'px';
+  document.body.appendChild(e);setTimeout(()=>e.remove(),8500);
+ }
+}
+setInterval(updateCountdown,1000);updateCountdown();
+</script>
+</body>
+</html>
